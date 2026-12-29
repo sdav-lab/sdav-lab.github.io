@@ -1,94 +1,78 @@
-import React from 'react';
-import { Brain, Activity, Users, ChevronRight, Database, Trophy } from 'lucide-react';
-
-const LabWebsite = () => {
-  return (
-    <div className="min-h-screen bg-gray-50">
-      {/* Hero Section */}
-      <header className="bg-blue-900 text-white">
-        <div className="container mx-auto px-6 py-16">
-          <h1 className="text-4xl font-bold mb-4">Sports Technology Lab</h1>
-          <p className="text-xl mb-8">Advancing the intersection of AI, sports analytics, and consumer behavior</p>
-          <button className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg flex items-center">
-            Learn More <ChevronRight className="ml-2" size={20} />
-          </button>
-        </div>
-      </header>
-
-      {/* Research Areas Section */}
-      <section className="py-16">
-        <div className="container mx-auto px-6">
-          <h2 className="text-3xl font-bold mb-12 text-center">Research Areas</h2>
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="mb-4">
-                <Brain className="text-blue-600" size={40} />
-              </div>
-              <h3 className="text-xl font-semibold mb-3">AI in Sports</h3>
-              <p className="text-gray-600">Developing advanced AI systems for performance analysis, injury prevention, and game strategy optimization.</p>
-            </div>
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="mb-4">
-                <Activity className="text-blue-600" size={40} />
-              </div>
-              <h3 className="text-xl font-semibold mb-3">Sports Analytics</h3>
-              <p className="text-gray-600">Leveraging data analytics to enhance athletic performance and team decision-making processes.</p>
-            </div>
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="mb-4">
-                <Users className="text-blue-600" size={40} />
-              </div>
-              <h3 className="text-xl font-semibold mb-3">Consumer Behavior</h3>
-              <p className="text-gray-600">Understanding fan engagement and sports consumption patterns through data-driven research.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Latest Projects Section */}
-      <section className="bg-gray-100 py-16">
-        <div className="container mx-auto px-6">
-          <h2 className="text-3xl font-bold mb-12 text-center">Latest Projects</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="flex items-center mb-4">
-                <Database className="text-blue-600 mr-3" size={24} />
-                <h3 className="text-xl font-semibold">Machine Learning for Player Performance</h3>
-              </div>
-              <p className="text-gray-600">Developing predictive models for athlete performance using advanced machine learning techniques.</p>
-            </div>
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="flex items-center mb-4">
-                <Trophy className="text-blue-600 mr-3" size={24} />
-                <h3 className="text-xl font-semibold">Fan Engagement Analytics</h3>
-              </div>
-              <p className="text-gray-600">Analyzing digital fan behavior to enhance sports marketing and engagement strategies.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Contact Section */}
-      <section className="py-16">
-        <div className="container mx-auto px-6 text-center">
-          <h2 className="text-3xl font-bold mb-8">Get in Touch</h2>
-          <p className="text-gray-600 mb-8">Interested in collaborating or learning more about our research?</p>
-          <button className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg">
-            Contact Us
-          </button>
-        </div>
-      </section>
-
-      {/* Footer */}
-      <footer className="bg-gray-800 text-white py-8">
-        <div className="container mx-auto px-6">
-          <div className="text-center">
-            <p>© 2025 Sports Technology Lab. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sean Davis, PhD. Sport Technology Lab</title>
+  <meta name="description" content="Sean Davis, Assistant Professor of Sport Management at the University of North Florida. Sport Technology Lab.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Sean Davis, PhD. Sport Technology Lab <span>Sean Davis, University of North Florida</span></a>
+      <nav>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+      </nav>
     </div>
-  );
-};
+  </header>
 
-export default LabWebsite;
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1>Sean Davis</h1>
+          <p class="lede">Assistant Professor of Sport Management, Department of Leadership, Organization, &amp; Community Impact, College of Education and Human Services, University of North Florida.</p>
+          <p class="bio">Dr. Davis joined UNF in August 2024. He studies how artificial intelligence and newer sport technologies shape consumer perceptions and behavior, and he teaches Sport Business Analytics, Introduction to Sport Analytics, and Research Methods.</p>
+        </div>
+        <figure class="portrait">
+          <img src="assets/sean-davis-headshot.jpg" alt="Sean Davis" width="148" height="222">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Featured work</h2>
+      <ul class="plain">
+        <li><a class="row" href="https://sdav-lab.github.io/asarbook/"><span class="title">Applied Sport Analytics with R: AI-Enhanced Insights and Storytelling</span><br><span class="muted">Open textbook</span></a></li>
+        <li><a class="row" href="https://sdav-lab.github.io/sbarbook/"><span class="title">Sport Business Analytics with R</span><br><span class="muted">Open textbook for SPM 4703</span></a></li>
+        <li><a class="row" href="https://doi.org/10.1016/j.ijme.2026.101585"><span class="title">ChatGPT in management education</span><br><span class="muted">Chang, Davis, &amp; Chen. The International Journal of Management Education, 2027.</span></a></li>
+        <li><a class="row" href="https://www.unf.edu/silverfield/news/Stories/SIJAX-PORL-SportBetting.html"><span class="title">UNF Poll: Florida Places Its Bets, and Pushes Back</span><br><span class="muted">PORL and Sport IMPACT JAX, May 14, 2026.</span></a></li>
+      </ul>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>Current research</h2>
+        <ul class="list">
+          <li>Applying artificial intelligence and machine learning to practical industry problems</li>
+          <li>Mediated-environment advertisements in AR/VR</li>
+          <li>Sport fans’ emotional responses and brand images</li>
+          <li>eSport advertising and virtual product consumption</li>
+          <li>Athletic program donor behavior and collegiate football season-ticket acquisition and retention</li>
+          <li>Sport management student outcomes and curriculum</li>
+        </ul>
+      </div>
+      <div>
+        <h2>On campus</h2>
+        <ul class="list">
+          <li>Faculty Fellow, UNF Sport Data Analytics Lab, 2025–present</li>
+          <li>Faculty advisor, UNF Sport Analytics Club, 2024–present</li>
+          <li>Sport IMPACT JAX press releases on Florida sport betting and fan research</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Sean Davis, PhD. Sport Technology Lab · <a href="mailto:s.davis@unf.edu">s.davis@unf.edu</a> · <a href="https://github.com/sdav-lab">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
