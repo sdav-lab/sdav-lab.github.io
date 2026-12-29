@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Does the golf ball matter? · Sean Davis, PhD. Sport Technology Lab</title>
+  <meta name="description" content="We tested seven golf balls with 17 golfers and found no reliable difference in distance. Here is what we learned and what we would test next.">
+  <meta property="og:title" content="Does the golf ball matter? A pilot test with 17 golfers">
+  <meta property="og:description" content="We tested seven golf balls with 17 golfers and found no reliable difference in distance. Here is what we learned and what we would test next.">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Sean Davis, PhD. Sport Technology Lab <span>Sean Davis, University of North Florida</span></a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../research.html">Research</a>
+        <a href="../publications.html">Publications</a>
+        <a href="../teaching.html">Teaching</a>
+        <a href="../work.html" aria-current="page">Work</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+<!-- REPORT START: keep this article if you move the page into a site template -->
+<article class="golf-report">
+<h1>Does the golf ball matter? A pilot test with 17 golfers</h1>
+<p class="byline">Sean Davis · December 29, 2026 · University of North Florida, with First Tee of North Florida</p>
+<p class="lead"><strong>In 357 launch monitor shots, no golf ball went reliably farther than the others.</strong> We saw hints that the best ball might depend on swing speed, but the evidence rests on too few shots to recommend a ball to anyone yet.</p>
+<dl class="stats"><div><dt>golfers</dt><dd>17</dd></div><div><dt>golf balls</dt><dd>7</dd></div><div><dt>clubs</dt><dd>3</dd></div><div><dt>shots</dt><dd>357</dd></div></dl>
+<h2>Why we ran this test</h2>
+<p>Golf ball makers advertise distance, feel and control, and many performance tests use swing robots. Robots repeat the same swing. People do not. We wanted to know whether differences between balls show up when real golfers, most of them young players, hit them.</p>
+<h2>What we did</h2>
+<p>Seventeen golfers, 12 youth and 5 adults, hit shots into an indoor launch monitor. Each golfer hit all seven balls, using three clubs: a youth driver, a hybrid and a 7-iron. Most ball and club combinations were hit once per golfer, and one combination was missed.</p>
+<figure><img src="images/photo-clubs.jpg" alt="Two golf clubs side by side: a U.S. Kids Ultralight youth driver marked 19 degrees, and a U.S. Kids Ultralight youth 7-iron." width="1620" height="800" loading="lazy"><figcaption>The youth driver and a youth 7-iron from the test.</figcaption></figure>
+<p>The balls were the Bridgestone Tour B RX, Callaway Supersoft, Kirkland Performance+, Mizuno Pro X, Noodle, TaylorMade SpeedSoft and Top Flite Gamer.</p>
+<p>We compared total distance, meaning carry plus roll, using a statistical model that accounts for each golfer’s usual distance with each club.</p>
+<figure><img src="images/photo-driver.jpg" alt="A graduate student testing the simulator setup, standing over a golf ball with a driver, with a virtual fairway on the screen." width="1500" height="1200" loading="lazy"><figcaption>A graduate student tests the simulator setup before the sessions. The student was not a study participant.</figcaption></figure>
+<h2>What we found</h2>
+<h3>No ball stood apart overall</h3>
+<p>After adjustment, the longest and shortest balls differed by about 10 yards. A single golfer’s shots typically varied by about 28 yards from what the model expected. Against that much variation, the differences between balls could easily be chance (F(6, 339) = 0.86, p = .53).</p>
+<p>A second, separate analysis gave the same answer (p = .54). So did removing 16 likely mishits or sensor errors (p = .26), and looking at carry distance instead of total (p = .51).</p>
+<figure><img src="images/figure-1-ball-averages.png" alt="Dot chart of seven golf balls showing distance above or below average. Every ball’s 95% interval includes zero." width="1800" height="1000" loading="lazy"></figure>
+<p>The longest ball also changed from golfer to golfer. The Callaway Supersoft averaged longest for 6 of the 17 golfers, more than any other ball but well short of most.</p>
+<figure><img src="images/figure-2-longest-ball-counts.png" alt="Bar chart of how many golfers hit each ball longest on average. Callaway Supersoft 6, Bridgestone Tour B RX 5, Noodle 2, Kirkland Performance+ 2, and the other three balls 1 each. One tie is counted twice." width="1800" height="1000" loading="lazy"></figure>
+<h3>Ball speed tracked distance closely</h3>
+<p>Shots that left the club faster went farther. The correlation between ball speed and total distance was 0.94 across all shots, and 0.76 when comparing a golfer’s shots with the same club. How the golfer struck the ball told us far more than which ball it was.</p>
+<figure><img src="images/figure-3-ball-speed.png" alt="Scatter chart of 357 shots by club. Total distance rises steadily with ball speed for the youth driver, hybrid and 7-iron." width="1800" height="1120" loading="lazy"></figure>
+<p>It also mattered which club they could hit well. Some of the young golfers struggled with the driver but not with the irons, and 7-iron shots averaged 147 yards against 126 for the driver.</p>
+<figure><img src="images/figure-4-distance-by-club.png" alt="Dot chart of every shot by club. Average distance was 126 yards for the youth driver, 135 for the hybrid and 147 for the 7-iron, with wide overlap." width="1800" height="1000" loading="lazy"></figure>
+<h3>Swing speed might change the answer, but we can’t say yet</h3>
+<p>Our first analysis suggested that ball rankings changed with swing speed and club (F(24, 376) = 2.22, p &lt; .001). We then checked how sturdy that result was.</p>
+<p>Only 11 driver shots were hit at 95 mph or faster, and five of the seven balls had just one each. Results for those balls hinge on a single swing. Without those five shots, the pattern no longer met the usual threshold for statistical significance (p = .08).</p>
+<figure><img src="images/figure-5-fast-driver-shots.png" alt="Dot chart of the 11 driver shots at 95 mph or faster, by ball. Five of the seven balls have only one shot." width="1800" height="1000" loading="lazy"></figure>
+<p>We also tested the idea using each golfer’s typical swing speed instead of the speed of each shot. That showed no reliable pattern either (p = .19).</p>
+<p>We treat this as a question for the next study, not a fitting guide.</p>
+<h2>What this means for golfers</h2>
+<ul>
+<li>Our results do not support choosing one of these balls over another for distance.</li>
+<li>Solid, consistent contact is a better place to look for yards.</li>
+<li>We measured distance only. Feel, short-game spin, durability and price may still be good reasons to prefer a ball.</li>
+</ul>
+<figure class="tall"><img src="images/photo-putting.jpg" alt="A graduate student testing the putting station, putting a golf ball along a mat indoors." width="660" height="960" loading="lazy"><figcaption>A graduate student, also not a study participant, tests the putting station before the sessions. This report does not cover putting.</figcaption></figure>
+<h2>Limits of this pilot</h2>
+<ul>
+<li><strong>Small sample.</strong> We could reliably detect only large differences between two balls, roughly 15 yards or more. Smaller real differences may exist.</li>
+<li><strong>Few fast swings.</strong> Only 57 of 357 shots were at 95 mph or faster.</li>
+<li><strong>Few repeats.</strong> With mostly one shot per ball and club, one mishit can move a result. The driver was also a youth model, so driver results may not carry over to full-size clubs.</li>
+<li><strong>Indoor testing.</strong> The launch monitor estimates ball flight, so wind and real turf were not part of the test.</li>
+</ul>
+<h2>What comes next</h2>
+<p>A follow-up study should have each golfer hit several shots with every ball, include more fast swingers, and set swing speed groups by golfer before testing begins.</p>
+<h2>Acknowledgments</h2>
+<p>Thank you to First Tee of North Florida and to the golfers who took part.</p>
+<p>Sean Davis personally funded this work. No ball manufacturer provided funding.</p>
+<p>This study was conducted under University of North Florida Institutional Review Board approval.</p>
+</article>
+<!-- REPORT END -->
+  </main>
+  <footer>
+    <div class="wrap">Sean Davis, PhD. Sport Technology Lab · <a href="mailto:s.davis@unf.edu">s.davis@unf.edu</a></div>
+  </footer>
+</body>
+</html>

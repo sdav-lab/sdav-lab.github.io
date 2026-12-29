@@ -169,6 +169,83 @@ footer {
   font-size: 14px;
 }
 
+.golf-report { padding: 1.75rem 0 0.5rem; }
+
+.golf-report h1 { margin-bottom: 0.6rem; }
+
+.golf-report h2 { margin: 1.75rem 0 0.6rem; }
+
+.golf-report h3 { margin: 1.25rem 0 0.4rem; }
+
+.golf-report p { margin: 0 0 0.85rem; }
+
+.golf-report .byline {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 1rem;
+}
+
+.golf-report .lead { max-width: 40rem; }
+
+.golf-report figure {
+  margin: 1.15rem auto 1.35rem;
+  max-width: 720px;
+}
+
+.golf-report img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.golf-report figure.tall { max-width: 360px; }
+
+.golf-report figcaption {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.golf-report ul {
+  margin: 0 0 0.85rem;
+  padding-left: 1.15rem;
+}
+
+.golf-report li { margin: 0.4rem 0; }
+
+.golf-report .stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+
+.golf-report .stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  min-width: 0;
+}
+
+.golf-report .stats dd {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 650;
+  line-height: 1.2;
+  color: var(--link);
+}
+
+.golf-report .stats dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+
 @media (max-width: 700px) {
   .hero-grid,
   .about-hero,
@@ -179,4 +256,8 @@ footer {
   .portrait img { width: 112px; }
   .portrait img { height: 168px; }
   h1 { font-size: 24px; }
+  .golf-report .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .golf-report .stats dd { font-size: 24px; }
+  .golf-report figure { max-width: 100%; }
+  .golf-report figure.tall { max-width: 100%; }
 }
